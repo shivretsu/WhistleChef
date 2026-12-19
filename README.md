@@ -15,7 +15,7 @@ A hobbyist ESP32 prototype by ShivRetsu that detects pressure-cooker whistles an
 
 [Editable SVG](docs/WhistleChef_Larger_ESP32.svg)
 
-The project owner has confirmed the wiring shown, including the microphone and OLED at 3.3 V and servo power from the ESP32 board's 5 V pin. The asterisks and dashed lines in the approved artwork reflect the earlier uncertainty about supply wiring, not a different connection.
+The project owner has confirmed the wiring shown, including the microphone and OLED at 3.3 V and servo power from the ESP32 board's 5 V pin.
 
 | Component | Terminal | ESP32 connection |
 | --- | --- | --- |
