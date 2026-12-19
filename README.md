@@ -9,6 +9,29 @@ A hobbyist ESP32 prototype by ShivRetsu that detects pressure-cooker whistles an
 - `3D Models/Gripper.stl` — original gripper model.
 - `3D Models/WhistleChef Base.stl` — original base model.
 
+## Wiring diagram
+
+![WhistleChef wiring diagram](docs/WhistleChef_Larger_ESP32.png)
+
+[Editable SVG](docs/WhistleChef_Larger_ESP32.svg)
+
+The project owner has confirmed the wiring shown, including the microphone and OLED at 3.3 V and servo power from the ESP32 board's 5 V pin. The asterisks and dashed lines in the approved artwork reflect the earlier uncertainty about supply wiring, not a different connection.
+
+| Component | Terminal | ESP32 connection |
+| --- | --- | --- |
+| Analog microphone | AO | GPIO 34 |
+| Analog microphone | VCC | 3.3 V |
+| Analog microphone | GND | GND |
+| SSD1306 OLED | SDA | GPIO 21 |
+| SSD1306 OLED | SCL | GPIO 22 |
+| SSD1306 OLED | VCC | 3.3 V |
+| SSD1306 OLED | GND | GND |
+| DS3230 servo | Signal | GPIO 18 |
+| DS3230 servo | V+ | Board 5 V |
+| DS3230 servo | GND | GND |
+
+The signal GPIOs match the firmware. Pin positions in the illustration are logical, not a physical header pinout. Confirmation of the prototype wiring is not an independent electrical safety assessment: verify the module ratings and board 5 V rail's ability to handle servo peak/stall current.
+
 ## Software dependencies
 
 - ESP32 Arduino board support (WiFi, WebServer, DNSServer, Preferences and Wire)
