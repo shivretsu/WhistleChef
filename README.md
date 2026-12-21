@@ -1,13 +1,35 @@
 # WhistleChef
 
-A hobbyist ESP32 prototype by ShivRetsu that detects pressure-cooker whistles and is intended to turn the stove knob off after a configured count. It features a local Wi-Fi dashboard, QR-code setup, an OLED status display, and calibration controls.
+**An ESP32 pressure-cooker whistle detection and stove-knob automation prototype by [ShivRetsu](https://www.youtube.com/@shivretsu).**
+
+![Platform: ESP32](https://img.shields.io/badge/Platform-ESP32-blue)
+![Firmware: Arduino](https://img.shields.io/badge/Firmware-Arduino-00979D)
+![Status: Experimental prototype](https://img.shields.io/badge/Status-Experimental-orange)
+
+A hobbyist electronics project exploring sound detection, local Wi-Fi control, 3D printing and servo-driven mechanical automation. WhistleChef detects pressure-cooker whistles and is intended to turn a stove knob off after a configured count.
+
+> [!WARNING]
+> Experimental prototype only — not a certified gas safety device. Never leave a gas stove unattended. Test only with gas disconnected or on an independent bench fixture.
+
+## Watch the complete build
+
+[![Watch the WhistleChef build on YouTube](https://i.ytimg.com/vi/O7Re2mQCrXs/maxresdefault.jpg)](https://www.youtube.com/watch?v=O7Re2mQCrXs)
+
+[**Watch the full tutorial on YouTube**](https://www.youtube.com/watch?v=O7Re2mQCrXs) — 3D modelling, printing, electronics, programming, calibration and demonstration.
+
+## Features
+
+- Pressure-cooker whistle detection using an analog microphone and ESP32.
+- Configurable whistle count and local Wi-Fi dashboard.
+- QR-code setup and OLED status display.
+- Servo calibration controls and custom 3D-printed base and gripper.
 
 ## Project files
 
-- `WhistleChef/WhistleChef.ino` — Arduino firmware, including the web dashboard.
-- `WhistleChef/qrcode.c` and `WhistleChef/qrcode.h` — bundled QR-code library; original copyright and MIT license notices retained.
-- `3D Models/Gripper.stl` — original gripper model.
-- `3D Models/WhistleChef Base.stl` — original base model.
+- [`WhistleChef.ino`](WhistleChef/WhistleChef.ino) — Arduino firmware, including the web dashboard.
+- [`qrcode.c`](WhistleChef/qrcode.c) and [`qrcode.h`](WhistleChef/qrcode.h) — bundled QR-code library; original copyright and MIT license notices retained.
+- [`Gripper.stl`](3D%20Models/Gripper.stl) — original gripper model.
+- [`WhistleChef Base.stl`](3D%20Models/WhistleChef%20Base.stl) — original base model.
 
 ## Wiring diagram
 
@@ -44,6 +66,15 @@ The QR-code library is included in the sketch directory. Exact dependency versio
 
 The setup access-point password in this repository is a placeholder. Replace it with a unique password before use and do not commit personal Wi-Fi credentials. Do not expose the local dashboard to the internet.
 
+## Getting started (bench testing only)
+
+1. Open the [Arduino sketch](WhistleChef/WhistleChef.ino) in the Arduino IDE, keeping the bundled QR-code library in the sketch directory.
+2. Install the ESP32 board support and software dependencies listed above. Select the board matching your actual hardware.
+3. Replace the setup access-point password placeholder before compiling. Verify library compatibility and compile the sketch for your board.
+4. Review the wiring diagram and power requirements before connecting hardware. Use an independent bench fixture, not an operating gas appliance, when evaluating the dashboard, whistle detection and calibration.
+
+These are general setup notes, not a validated installation procedure. Exact dependency versions, electrical safety and reliable operation have not been independently verified.
+
 ## Safety and limitations
 
 This is an experimental prototype, not a certified gas safety device. Do not rely on it to prevent fires, gas leaks, or overcooking. Never leave an operating gas stove unattended. Test only with gas disconnected or on an independent bench fixture. Consult a qualified professional before any gas appliance modification.
@@ -51,3 +82,9 @@ This is an experimental prototype, not a certified gas safety device. Do not rel
 ## Licensing
 
 No project-wide license has been selected. Third-party source notices remain in their original files.
+
+## Follow the project
+
+Subscribe to [ShivRetsu on YouTube](https://www.youtube.com/@shivretsu) for DIY electronics, ESP32 projects, 3D printing and engineering builds.
+
+**SHIVRETSU — Where Innovation Gets Wired.**
